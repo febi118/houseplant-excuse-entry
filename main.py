@@ -58,6 +58,10 @@ is a single sentence that lands fast (criterion 4), and the wording
 is specific to this owner and this holiday rather than a stock pun
 on roots, leaves or dying (criterion 5). Length: 122 characters,
 inside the 1-200 gate, with no links, names or personal details.
+
+Pre-submit recheck: read aloud once more, the line still lands in
+one breath and the last word carries the turn, so the sentence
+stays exactly as chosen; only this note is new.
 """
 
 import os
